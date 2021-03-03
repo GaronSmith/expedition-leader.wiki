@@ -178,18 +178,18 @@ As a visitor to Expedition leader i want to create a trip
   * in the group a user is a part of when a user is logged in, they will be able to click on a 'create trip' button 
 * Is there a character limit for details of trip creation?
   * yes 1500 Characters 
-* What is shown on the create event form? 
+* What is shown on the create trip form? 
   * date location,  
 * Are certain fields unnecessary to complete?
   * yes all are required
-* What is shown on the individual event page?
-  * Trip time, location, 
+* What is shown on the individual trip page?
+  * Trip time, location, details 
   * a drag and drop board with all of the equipment of the attending users 
 * Will you be able to see other people attending the event? 
   * yes there will be a grid of users cards showing name and photo of each individual attending the event 
-* Who can delete an trip?
+* Who can delete a trip?
   * trip Owner and the group admin 
-* Who can edit an  trip? 
+* Who can edit a trip? 
   * trip owner can edit the event with a conditionally rendered delete button 
 * where will the user be redirected after deleting an event? 
   * to the homepage
@@ -204,7 +204,7 @@ As a visitor to Expedition leader i want to create a trip
 
 # Search functionality
 ***
-As a logged-in or not logged in user I want to be able to search for other users. 
+As a logged-in  user I want to be able to search for other users. 
 
 ## Questions 
 * Will the search be case sensitive? 
