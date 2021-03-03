@@ -41,48 +41,6 @@ As an unauthorized user, I want to be able to login to the website via a Modal f
   * Then I will view the most recent added movie to each of my blockbuster shelves 
   * Then I will view my current movie watching status
 
-# Sign-Up
-***
- As an unauthorized user, I want to be able to sign up for the website via a signup form modal
-
-# Questions
-* How long should the user session last?
-  * 1 week
-* What information are we collecting from the user?
-  *  First Name, Last Name, Email Address, Location, Password
-* Will we confirm their password during signup?
-  * Yes
-* What does the UX look like? What does the form look like? How simple is it?
-  * UX will be a pop up modal allowing for toggle between signup and login 
-* Where should the user be redirected after signup? 
-  * User will be redirected back to the homepage 
-* What makes each user unique. 
-  * Email should be what makes user unique.
-  * Show the message, "Sorry, that email address or username already exists."
-* What are the password requirements?
-  * At least 6 characters, must include 1 Uppercase, 1 Lowercase, 1 Number
-* What happens if the user's password isn't strong enough?
-  * Assuming the password and password confirm fields are right above the submit button, stay on the same page, and show the message, "Sorry, the password you entered does not meet our requirements."
-* Are we allowing sign up via OAuth?
-  * Not during MVP potential bonus 
-* Do we need a confirmation email? 
-  * No, as email correspondence is out of scope.
-* What routes should we use for sign up?
-  * User will sign up via /api/signup route 
-  * If sign up is successful, user will be redirected to /homepage
-
-# Acceptance Criteria
-* Given that I'm a user who has not yet signed up and 
-  * When I'm on the /signup route
-  * Then there will be a signup form with username, email, and password field and a "Sign Up" button to submit the form (bio, first name, last name??)
-* When I try to fill out the form with an email or username that already exists with a valid password and press Enter or the "Sign Up" button
-  * Then, at the top of the form, I will see a red message "Sorry, that email address or username already exists."
-* When I try to fill out the form with a password shorter than 6 characters and/or missing the specific character requirements
-  * Then, at the top of the form, I will see a red message "Sorry, password must be at least 6 characters long and contain one of each of the following characters: uppercase, lowercase, number."
-* When I try to fill out the form with a valid email, username, and password and press Enter or the "Sign Up" button
-  * Then, I will be redirected to the homepage at / route
-* Given that I am a user that just signed up, when I refresh the homepage at / route
-  * Then, I will still be logged in
 
 # Sign-Up
 ***
