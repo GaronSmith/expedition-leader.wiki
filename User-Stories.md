@@ -123,28 +123,29 @@ As a logged-in user, I want to create a group, so that i can create trips with d
   * There is a list of pending join requests with approve/reject buttons rendered on the group and visible only to the  user.
 * How does a user join or leave a group?
   *A user must be invited to the group aand can leave with a exit button 
-
+* How are the groups created?
+   * with a create group form in the NavBar
 
 # Trips
 ***
-As a visitor to Expedition leader i want to create a trip 
+As a visitor to Expedition leader I want to create a trip 
 
 ## Questions 
 * Will not logged in users be able to view trips?
-  * No not logged in users will be able to search for other users 
-* How will a user create an trip? 
+  * no only the splash page 
+* How will a user create a trip? 
   * in the group a user is a part of when a user is logged in, they will be able to click on a 'create trip' button 
 * Is there a character limit for details of trip creation?
   * yes 1500 Characters 
 * What is shown on the create trip form? 
-  * date location,  
+  * date location, and the ability to select individuals from the group 
 * Are certain fields unnecessary to complete?
   * yes all are required
 * What is shown on the individual trip page?
   * Trip time, location, details 
   * a drag and drop board with all of the equipment of the attending users 
 * Will you be able to see other people attending the event? 
-  * yes there will be a grid of users cards showing name and photo of each individual attending the event 
+  * yes there will be a column for each individual
 * Who can delete a trip?
   * trip Owner and the group admin 
 * Who can edit a trip? 
